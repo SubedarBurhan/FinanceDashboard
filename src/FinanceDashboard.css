@@ -1,0 +1,177 @@
+/* Core Variables aligned with portfolio theme */
+:root {
+  --bg-deep: #050914;      
+  --bg-card: #0c1322;      
+  --bg-input: #121c33;
+  --accent-cyan: #38bdf8;  
+  --accent-hover: #0ea5e9; 
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --border-color: rgba(56, 189, 248, 0.15);
+  --success: #22c55e;
+  --danger: #ef4444;
+}
+
+body {
+  background-color: var(--bg-deep);
+}
+
+.dashboard-wrapper {
+  background-color: var(--bg-deep);
+  min-height: 100vh;
+  font-family: 'Inter', system-ui, sans-serif;
+  color: var(--text-main);
+}
+
+/* Typography & Utilities */
+.text-cyan { color: var(--accent-cyan) !important; }
+.text-light { color: var(--text-main) !important; }
+.text-muted { color: var(--text-muted) !important; }
+.text-success { color: var(--success) !important; }
+.text-danger { color: var(--danger) !important; }
+.text-sm { font-size: 0.875rem; }
+
+/* Navbar */
+.custom-navbar {
+  background-color: rgba(5, 9, 20, 0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-color);
+  z-index: 1000;
+}
+
+.brand-logo {
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: var(--text-main) !important;
+  letter-spacing: -0.5px;
+}
+
+/* Cards */
+.custom-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.custom-card:hover {
+  border-color: rgba(56, 189, 248, 0.4);
+}
+
+.alert-cyan {
+  background-color: rgba(56, 189, 248, 0.05);
+  border-left: 4px solid var(--accent-cyan);
+}
+
+/* Buttons & Inputs */
+.custom-btn {
+  background-color: var(--accent-cyan);
+  color: #000;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  transition: all 0.2s ease;
+}
+
+.custom-btn:hover {
+  background-color: var(--accent-hover);
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.4);
+  color: #000;
+}
+
+.custom-btn-outline {
+  background-color: transparent;
+  color: var(--accent-cyan);
+  border: 1px solid var(--accent-cyan);
+  font-weight: 500;
+  border-radius: 8px;
+}
+
+.custom-btn-outline:hover {
+  background-color: rgba(56, 189, 248, 0.1);
+  color: var(--accent-cyan);
+}
+
+.custom-btn-danger {
+  background-color: transparent;
+  color: var(--danger);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  border-radius: 6px;
+}
+
+.custom-btn-danger:hover {
+  background-color: rgba(239, 68, 68, 0.1);
+  color: var(--danger);
+}
+
+.custom-input, .custom-select {
+  background-color: var(--bg-input) !important;
+  border: 1px solid var(--border-color) !important;
+  color: var(--text-main) !important;
+  border-radius: 8px;
+}
+
+.custom-input:focus, .custom-select:focus {
+  box-shadow: 0 0 0 0.2rem rgba(56, 189, 248, 0.25) !important;
+  border-color: var(--accent-cyan) !important;
+}
+
+/* Tables */
+.custom-table th {
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+  padding-bottom: 12px;
+}
+
+.custom-table td {
+  padding: 16px 10px;
+  background-color: transparent !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03) !important;
+}
+
+.custom-badge {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: var(--text-muted);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+/* Custom CSS Charts */
+.chart-container {
+  height: 200px;
+  padding-top: 20px;
+}
+
+.chart-bar-wrapper {
+  flex: 1;
+  height: 100%;
+}
+
+.chart-bar {
+  width: 30px;
+  background: linear-gradient(180deg, var(--accent-cyan) 0%, rgba(56,189,248,0.2) 100%);
+  border-radius: 4px 4px 0 0;
+  transition: height 1s ease-out;
+  border: 1px solid var(--accent-cyan);
+  border-bottom: none;
+}
+
+.custom-progress {
+  height: 8px;
+  background-color: var(--bg-input);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.bg-cyan {
+  background-color: var(--accent-cyan);
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
+}
